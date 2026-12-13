@@ -1,9 +1,9 @@
----
+ ---
 title: "LED CUBE"
 github: "https://github.com/rosan-24/led-cube"
 description: "4x4x4 led cube powered by esp32"
 created_at: "2026-11-06"
-total_time: "10h 24m"
+total_time: "13h 54m"
 ---
 ---
 title: "LED CUBE"
@@ -115,3 +115,13 @@ So basically, I worked on organizing the LED layers and testing the connections 
 ![](https://fabricate.hackclub-assets.com/84264bb7e91d9d86c7d9df82b23946c3261579da3cc5dab0afbe7a44eb307532/image-jpeg/ad8a799b46.jpg)
 
 **Total time spent: 1h**
+
+# December 13, 2026: reworked
+<!-- fabricate:entry 6175 -->
+
+so i have reworked the placement of the LED layers in the enclosure, adjusted the mounting holes for the ESP32, updated the wiring paths to prevent overlaps, corrected the component quantities in the BOM, and ensured that the total cost now matches the updated cart screenshots in the review notes. in the enclosure and the bom
+
+![](https://fabricate.hackclub-assets.com/42754e1cfe7ba451b73dd220bc5bfae6f58a9b355ee5ace79e8935761a90aa1f/image-png/Screenshot%202026-12-13%20221458.png)
+![](https://fabricate.hackclub-assets.com/c7b28254d2438d53737dd619e62b0946c7b7f8de89d47a4fa299fbf0cfb44387/image-png/Screenshot%202026-12-13%20221543.png)
+
+**Total time spent: 3h 30m**

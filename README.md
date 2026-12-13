@@ -49,12 +49,22 @@ The full build log is in [JOURNAL.md](JOURNAL.md).
 **Schematic:** the ESP32 DevKit, TP4056 charger, TPS61023 boost, power switch, 4 layer resistors, the layer connector LI1 and 16 column pads.
 
 **Power path:** LiPo cell to the TP4056 battery pads, then TP4056 OUT+ through SW1 to the boost input. The boost output (5 V) feeds the ESP32 VIN pin. All grounds are shared.
+<img width="960" height="540" alt="Screenshot 2026-11-11 000625" src="https://github.com/user-attachments/assets/45aa6dda-fa27-40c7-9d4c-cf379c01ad0c" />
+<img width="960" height="540" alt="Screenshot 2026-11-13 204906" src="https://github.com/user-attachments/assets/bc470c8a-58b0-4659-b244-fa24ed9f04d8" />
+<img width="960" height="540" alt="Screenshot 2026-11-13 204850" src="https://github.com/user-attachments/assets/a91d5eeb-299b-42a8-8c42-cf77a6c3f614" />
+<img width="960" height="540" alt="Screenshot 2026-11-21 221956" src="https://github.com/user-attachments/assets/7f4eabc7-7f31-479c-8875-4afb1daccfaa" />
+
+
+
 
 **PCB:**
 - Two copper layers (F.Cu and B.Cu), 131 tracks,0 vias,0 copper pours.
 - Track widths: 0.3 mm for LED layer and column nets, 0.5 mm for GND and VIN, 1.0 mm for the battery side.
 - All 29 nets are fully routed.
 - The gerbers in `Gerber.zip` match the current PCB.
+<img width="589" height="442" alt="Screenshot 2026-11-18 131807" src="https://github.com/user-attachments/assets/0f805d19-6ad1-43ba-84dd-3375ee7c4030" />
+<img width="960" height="540" alt="Screenshot 2026-11-22 130043" src="https://github.com/user-attachments/assets/7ee4ebfd-91f2-4c37-b099-ce4dab9657df" />
+
 
 ---
 
@@ -76,6 +86,7 @@ Layers LI1 pins 1 to 4, each through a 220 ohm resistor
 - **Step 1:** Check you have all the parts from the BOM.
 - **Step 2:** Then order the PCB from `Gerber.zip`.
 - **Step 3:** Print the enclosure from `Enclosure.stl`.
+https://github.com/rosan-24/led-cube/blob/main/CAD/Assembly%201.step
 - **Step 4:** Solder the parts, connect the battery and the cube wiring, and check every column and layer by hand.
 - **Step 5:** Flash the firmware once it's added to the repo.
 
