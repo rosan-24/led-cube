@@ -1,9 +1,9 @@
- ---
+  ---
 title: "LED CUBE"
 github: "https://github.com/rosan-24/led-cube"
 description: "4x4x4 led cube powered by esp32"
 created_at: "2026-11-06"
-total_time: "13h 54m"
+total_time: "14h 24m"
 ---
 ---
 title: "LED CUBE"
@@ -125,3 +125,18 @@ so i have reworked the placement of the LED layers in the enclosure, adjusted th
 ![](https://fabricate.hackclub-assets.com/c7b28254d2438d53737dd619e62b0946c7b7f8de89d47a4fa299fbf0cfb44387/image-png/Screenshot%202026-12-13%20221543.png)
 
 **Total time spent: 3h 30m**
+
+# December 29, 2026: BOM Update and 3D Model Progress
+<!-- fabricate:entry 8426 -->
+
+I have reworked the Bill of Materials (BOM) to improve the component selection and review the overall design.
+
+I also tried to find a 3D model for the 7-SIM Boost module, but unfortunately, I couldn't find a suitable model. However, I found that the dimensions of the available model match the actual module dimensions perfectly, so I plan to use it for the assembly.
+
+I will continue improving the 3D model and making sure the component placements accurately represent the final build.
+
+![](https://fabricate.hackclub-assets.com/a2c86ed856c3cb79f57130bd6329ef50c08fe66d9a5f4abfd53880b593ff5bef/image-png/Screenshot%202026-12-29%20203521.png)
+![](https://fabricate.hackclub-assets.com/f1d296c73830d5718ebca999199dfaf211080b5a4dbd7c6b30983486be1b2172/image-png/Screenshot%202026-12-29%20203542.png)
+![](https://fabricate.hackclub-assets.com/929bb80742db4c24c975fa772d531e4dd9f8b0ae3eae91081e894739f80a0d4d/image-png/Screenshot%202026-12-29%20203633.png)
+
+**Total time spent: 30m**
